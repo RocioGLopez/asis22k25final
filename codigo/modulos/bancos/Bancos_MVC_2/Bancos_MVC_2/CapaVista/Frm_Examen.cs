@@ -15,6 +15,57 @@ namespace Capa_Vista_Bancos
         public Frm_Examen()
         {
             InitializeComponent();
+
+            Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView config = new Capa_Controlador_Navegador.Cls_ConfiguracionDataGridView
+            {
+                Ancho = 1100,
+                Alto = 200,
+                PosX = 10,
+                PosY = 300,
+                ColorFondo = Color.AliceBlue,
+                TipoScrollBars = ScrollBars.Both,
+                Nombre = "dgv_Monedas"
+            };
+
+            string[] columnas = {
+                "tbl_paciente",
+                "pk_idPaciente",
+                "nombrePaciente",
+                "apellidoPaciente",
+                "fechaNacimientoPaciente",
+                "sexoPaciente",
+                "direccionPaciente",
+                "telefonoPaciente",
+                "estadoPaciente"
+            };
+
+            string[] sEtiquetas = {
+                "ID PAciente",
+                "nombre",
+                "apellido",
+                "fechaNacimientoPaciente",
+                "Genero",
+                "direccion",
+                "telefono",
+                "estadoPaciente"
+            };
+
+
+
+            int id_aplicacion = 1401;
+            int id_modulo = 6;
+            navegador1.IPkId_Aplicacion = id_aplicacion;
+            navegador1.IPkId_Modulo = id_modulo;
+            navegador1.configurarDataGridView(config);
+            navegador1.SNombreTabla = columnas[0];
+            navegador1.SAlias = columnas;
+            navegador1.SEtiquetas = sEtiquetas;
+            navegador1.mostrarDatos();
+        }
+
+        private void navegador1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

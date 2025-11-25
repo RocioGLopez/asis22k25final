@@ -97,6 +97,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Frm_Examen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Examen.Designer.cs">
+      <DependentUpon>Frm_Examen.cs</DependentUpon>
+    </Compile>
     <Compile Include="Frm_Mantenimiento_Prueba.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -279,6 +285,9 @@
     </Compile>
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Frm_Examen.resx">
+      <DependentUpon>Frm_Examen.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Frm_Mantenimiento_Prueba.resx">
       <DependentUpon>Frm_Mantenimiento_Prueba.cs</DependentUpon>
     </EmbeddedResource>

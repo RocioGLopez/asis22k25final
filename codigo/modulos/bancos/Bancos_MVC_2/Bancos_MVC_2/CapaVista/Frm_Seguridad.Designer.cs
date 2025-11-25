@@ -31,6 +31,7 @@
             this.TipoPagoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.Transacciones = new System.Windows.Forms.ToolStripMenuItem();
             this.pruebaToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.prueba3ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.procesosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.Btn_Bitacora = new System.Windows.Forms.ToolStripMenuItem();
             this.movimientosBancariosToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -54,7 +55,6 @@
             this.Pnl_Superior = new System.Windows.Forms.Panel();
             this.Lbl_Bancos = new System.Windows.Forms.Label();
             this.Pic_Cerrar = new System.Windows.Forms.PictureBox();
-            this.prueba3ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.Pnl_Superior.SuspendLayout();
@@ -176,6 +176,13 @@
             this.pruebaToolStripMenuItem.Text = "Prueba";
             this.pruebaToolStripMenuItem.Click += new System.EventHandler(this.pruebaToolStripMenuItem_Click);
             // 
+            // prueba3ToolStripMenuItem
+            // 
+            this.prueba3ToolStripMenuItem.Name = "prueba3ToolStripMenuItem";
+            this.prueba3ToolStripMenuItem.Size = new System.Drawing.Size(326, 26);
+            this.prueba3ToolStripMenuItem.Text = "ExamenMatenimientos";
+            this.prueba3ToolStripMenuItem.Click += new System.EventHandler(this.prueba3ToolStripMenuItem_Click);
+            // 
             // procesosToolStripMenuItem
             // 
             this.procesosToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -295,6 +302,7 @@
             this.optionsToolStripMenuItem.Name = "optionsToolStripMenuItem";
             this.optionsToolStripMenuItem.Size = new System.Drawing.Size(251, 26);
             this.optionsToolStripMenuItem.Text = "&Opciones";
+            this.optionsToolStripMenuItem.Click += new System.EventHandler(this.optionsToolStripMenuItem_Click);
             // 
             // cambiarContraseñaToolStripMenuItem
             // 
@@ -371,13 +379,6 @@
             this.Pic_Cerrar.TabIndex = 0;
             this.Pic_Cerrar.TabStop = false;
             this.Pic_Cerrar.Click += new System.EventHandler(this.Pic_Cerrar_Click);
-            // 
-            // prueba3ToolStripMenuItem
-            // 
-            this.prueba3ToolStripMenuItem.Name = "prueba3ToolStripMenuItem";
-            this.prueba3ToolStripMenuItem.Size = new System.Drawing.Size(326, 26);
-            this.prueba3ToolStripMenuItem.Text = "Prueba 3";
-            this.prueba3ToolStripMenuItem.Click += new System.EventHandler(this.prueba3ToolStripMenuItem_Click);
             // 
             // Frm_Seguridad
             // 

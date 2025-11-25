@@ -37,13 +37,14 @@ namespace Capa_Vista_Bancos
             this.navegador1.IPkId_Aplicacion = 0;
             this.navegador1.IPkId_Modulo = 0;
             this.navegador1.Location = new System.Drawing.Point(3, 13);
-            this.navegador1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.navegador1.Margin = new System.Windows.Forms.Padding(4);
             this.navegador1.Name = "navegador1";
             this.navegador1.SAlias = null;
             this.navegador1.SEtiquetas = null;
             this.navegador1.Size = new System.Drawing.Size(1573, 601);
             this.navegador1.SNombreTabla = null;
             this.navegador1.TabIndex = 0;
+            this.navegador1.Load += new System.EventHandler(this.navegador1_Load);
             // 
             // Frm_Mantenimiento_Prueba
             // 

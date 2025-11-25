@@ -425,6 +425,15 @@ namespace Capa_Vista_Bancos
         {
             //Frm_PRUEBA_3 M = new Frm_PRUEBA_3();
             //M.ShowDialog();
+
+           Frm_Examen E = new Frm_Examen();
+            E.ShowDialog();
+        }
+
+        private void optionsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Frm_Examen E = new Frm_Examen();
+            E.ShowDialog();
         }
     }
 }
