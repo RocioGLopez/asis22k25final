@@ -38,6 +38,10 @@ namespace Interfac_V3
         {
             //FormPrincipal forma = new FormPrincipal();
             //forma.Show();
+            Capa_Vista_Seguridad.Frm_Login frm = new Capa_Vista_Seguridad.Frm_Login();
+            frm.FormClosed += (s, args) => this.Show();
+            frm.Show();
+            this.Hide();
         }
 
         private void btnSalir_Click(object sender, EventArgs e)
@@ -59,6 +63,10 @@ namespace Interfac_V3
         {
             //FormPrincipal forma = new FormPrincipal();
             //forma.Show();
+            Capa_Vista_Bancos.Frm_Login frm = new Capa_Vista_Bancos.Frm_Login();
+            frm.FormClosed += (s, args) => this.Show();
+            frm.Show();
+            this.Hide();
         }
     }
 }
